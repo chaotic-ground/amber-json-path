@@ -1,5 +1,5 @@
 module "repo" {
-  source = "git::https://github.com/chaotic-ground/terraform-github-chaotic-repository?ref=v1.0.0"
+  source = "git::https://github.com/chaotic-ground/terraform-github-chaotic-repository?ref=v1.0.1"
 
   name        = "amber-json-path"
   description = "A jq-style path parser for Amber"
