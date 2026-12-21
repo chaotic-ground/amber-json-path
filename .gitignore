@@ -11,3 +11,5 @@
 
 # uv
 /.venv/
+/.jurassic_park/
+**/github.com
