@@ -44,4 +44,4 @@ jobs:
         run: git ls-files -z '*.ab' | xargs -0 -r -n1 amber check
 
       - name: Run the tests
-        run: amber test .
+        run: amber test tests
