@@ -20,11 +20,26 @@ main {
 }
 ```
 
-`json_path(path)` returns the path as a JSON array of keys (JSON strings) and indexes.
-It accepts `.`, `.key`, `.["any key"]`, `[0]` and `[-1]`, chained, and fails on anything else,
-such as `[]`, `..` or filters.
+Paths can use `.`, `.key`, `.["any key"]`, `[0]` and `[-1]`, chained.
 
 Use at your own risk.
+
+## Functions
+
+This list is generated from the doc comments by `scripts/docs.sh`, which runs `amber docs`.
+
+<!-- docs start -->
+
+### `json_path`
+
+```ab
+pub fun json_path(path: Text): Text?
+```
+
+Parses a jq-style `path` such as `.items[0].name` into a JSON array of keys and indexes.
+Fails on syntax the path grammar does not cover, such as `[]`, `..` or filters.
+
+<!-- docs end -->
 
 ## License
 
