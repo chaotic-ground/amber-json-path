@@ -31,7 +31,31 @@ test "json_path keeps quoted keys as JSON strings" {
 }
 
 test "json_path rejects unsupported syntax" {
-    for path in ["", "name", "..", ".a.", ".a..b", ".[]", ".a[]", "..a", ".a | length", ".a?", ".[1:2]", ".[a]", "[01]", "[-0]", "[-]", "[1", ".[\"a]", ".[\"a\"", ".[\"\\x\"]", ".[\"\\u12\"]", ".[\"a\"b]", ".é"] {
+    const unsupported = [
+        "",
+        "name",
+        "..",
+        ".a.",
+        ".a..b",
+        ".[]",
+        ".a[]",
+        "..a",
+        ".a | length",
+        ".a?",
+        ".[1:2]",
+        ".[a]",
+        "[01]",
+        "[-0]",
+        "[-]",
+        "[1",
+        ".[\"a]",
+        ".[\"a\"",
+        ".[\"\\x\"]",
+        ".[\"\\u12\"]",
+        ".[\"a\"b]",
+        ".é",
+    ]
+    for path in unsupported {
         assert(rejects(path))?
     }
 }
