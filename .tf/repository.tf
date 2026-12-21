@@ -2,9 +2,10 @@ module "repo" {
   source = "git::https://github.com/chaotic-ground/terraform-github-chaotic-repository?ref=v1.0.0"
 
   name        = "amber-json-path"
-  description = ""
+  description = "A jq-style path parser for Amber"
   required_checks = [
     "actionlint",
+    "amber",
     "no-long-comments",
     "repository-only",
     "rumdl",
