@@ -27,3 +27,7 @@ import {
   id       = "amber-json-path"
   to       = module.repo.github_repository_vulnerability_alerts.this[each.value]
 }
+import {
+  id = "amber-json-path:30169048"
+  to = module.repo.github_repository_ruleset.default
+}
